@@ -1,10 +1,12 @@
 <div align="center">
 
-# El Hassen Mohamed
+<img src="./header.svg" alt="El Hassen Mohamed — Statistics & Data Engineering" width="100%" />
 
-**Statistics & Data Engineering · Engineering Student · Nouakchott, Mauritania**
+<br/><br/>
 
-<br/>
+[Philosophy](#architectural-philosophy) · [Data Lifecycle](#end-to-end-data-lifecycle) · [Tech Stack](#technical-stack) · [Standards](#engineering-standards) · [Projects](#featured-projects)
+
+<br/><br/>
 
 <a href="https://www.linkedin.com/in/el-hassen-mohamed-49bab23ab"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-El_Hassen_Mohamed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://github.com/Melhassen?tab=repositories"><img alt="GitHub Repositories" src="https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
@@ -141,10 +143,10 @@ flowchart LR
 <summary><b>Capability map</b></summary>
 
 | Domain | Scope |
-|---|---|
+| :--- | :--- |
 | **Data Engineering & Integration** | End-to-end ETL/ELT, dimensional warehousing, batch and streaming pipelines |
 | **Statistics & Data Science** | Statistical inference, time-series forecasting, hypothesis testing, probabilistic and ML modeling |
-| **Analytics & BI** | KPI architecture, cohort and retention analysis, exploratory data analysis, automated reporting (SQL, Power BI, Metabase) |
+| **Analytics & BI** | KPI architecture, cohort and retention analysis, exploratory data analysis, automated reporting (`SQL`, `Power BI`, `Metabase`) |
 | **Infrastructure & Ops** | Containerized environments, Unix/Linux data processing, version-controlled workflows |
 
 </details>
@@ -154,7 +156,7 @@ flowchart LR
 ## Engineering Standards
 
 | Standard | In practice |
-|---|---|
+| :--- | :--- |
 | **Idempotent** | Re-running a pipeline on the same input yields the same state, with no duplicates and no drift |
 | **Validated** | Schema and quality checks sit at the boundary between ingestion and modeling |
 | **Reproducible** | Containerized environments and pinned dependencies, tracked in Git |
@@ -165,7 +167,7 @@ flowchart LR
 
 ## Featured Projects
 
-<table>
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Melhassen/unix-data-engineering-pipelines">unix-data-engineering-pipelines</a></h3>
@@ -173,7 +175,12 @@ flowchart LR
       <p>
         <kbd>Bash</kbd> <kbd>Linux</kbd> <kbd>ETL</kbd> <kbd>Automation</kbd>
       </p>
-      <a href="https://github.com/Melhassen/unix-data-engineering-pipelines">View repository →</a>
+      <details>
+        <summary><b>Pipeline stages</b></summary>
+        <p><code>Raw Files / Logs</code> &rarr; <code>Shell Extraction</code> &rarr; <code>Schema &amp; Row Validation</code> &rarr; <code>Normalized Output</code></p>
+      </details>
+      <br/>
+      <a href="https://github.com/Melhassen/unix-data-engineering-pipelines">View repository &rarr;</a>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Melhassen/mauritanian-langs">mauritanian-langs</a></h3>
@@ -181,7 +188,12 @@ flowchart LR
       <p>
         <kbd>Data Exploration</kbd> <kbd>Processing</kbd> <kbd>Computational Linguistics</kbd>
       </p>
-      <a href="https://github.com/Melhassen/mauritanian-langs">View repository →</a>
+      <details>
+        <summary><b>Analytical workflow</b></summary>
+        <p><code>Text Corpus Ingestion</code> &rarr; <code>Cleaning &amp; Tokenization</code> &rarr; <code>Statistical Distribution Analysis</code></p>
+      </details>
+      <br/>
+      <a href="https://github.com/Melhassen/mauritanian-langs">View repository &rarr;</a>
     </td>
   </tr>
 </table>
