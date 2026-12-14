@@ -2,14 +2,18 @@
 
 <img src="./header.svg" alt="El Hassen Mohamed — Statistics & Data Engineering" width="100%" />
 
-<br/><br/>
+<p>
+  <a href="#architectural-philosophy">Philosophy</a> &nbsp;·&nbsp;
+  <a href="#end-to-end-data-lifecycle">Data Lifecycle</a> &nbsp;·&nbsp;
+  <a href="#technical-stack">Tech Stack</a> &nbsp;·&nbsp;
+  <a href="#engineering-standards">Standards</a> &nbsp;·&nbsp;
+  <a href="#featured-projects">Projects</a>
+</p>
 
-[Philosophy](#architectural-philosophy) · [Data Lifecycle](#end-to-end-data-lifecycle) · [Tech Stack](#technical-stack) · [Standards](#engineering-standards) · [Projects](#featured-projects)
-
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/el-hassen-mohamed-49bab23ab"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-El_Hassen_Mohamed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://github.com/Melhassen?tab=repositories"><img alt="GitHub Repositories" src="https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<p>
+  <a href="https://www.linkedin.com/in/el-hassen-mohamed-49bab23ab"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-El_Hassen_Mohamed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/Melhassen?tab=repositories"><img alt="GitHub Repositories" src="https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
 
 </div>
 
@@ -202,8 +206,10 @@ flowchart LR
 
 <div align="center">
 
-**Open to conversations on data engineering, statistical modeling, and analytics.**
+<p><b>Open to conversations on data engineering, statistical modeling, and analytics.</b></p>
 
-<a href="https://www.linkedin.com/in/el-hassen-mohamed-49bab23ab">Connect on LinkedIn</a>
+<p>
+  <a href="https://www.linkedin.com/in/el-hassen-mohamed-49bab23ab">Connect on LinkedIn</a>
+</p>
 
 </div>
